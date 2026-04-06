@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Post</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Create Blog Post</h1>
+
+    <form method="POST" class="form">
+        <input type="text" name="title" placeholder="Title" required>
+        <textarea name="content" placeholder="Write your content..." required></textarea>
+        <button type="submit">Post</button>
+    </form>
+
+    <a href="/" class="back">← Back</a>
+</div>
+
+</body>
+</html>

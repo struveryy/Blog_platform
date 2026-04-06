@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Blog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 My Blog</h1>
+
+    <a href="/create" class="btn">Create New Post</a>
+
+    <div class="posts">
+        {% for post in posts %}
+        <div class="card">
+            <h2>{{ post.title }}</h2>
+            <p>{{ post.content }}</p>
+
+            <a href="/edit/{{ loop.index0 }}" class="edit">Edit</a>
+            <a href="/delete/{{ loop.index0 }}" class="delete">Delete</a>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>
